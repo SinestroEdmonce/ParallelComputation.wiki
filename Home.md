@@ -116,10 +116,10 @@
         : -pq         enable the parallel quick sorting
         : -pe         enable the parallel enumeration sorting
         : -pm         enable the parallel merge sorting
-        : -t          the maximum number of threads that can be created
+        : -t          the maximum layer: 2^t is the number of threads that can be created
         : -n          The number that be reduced on the amount of threads every time
-        : -s          input the data source path
-        : -r          input the result storage path
+        : -s          the data source path
+        : -r          the result storage path
         : -h          see the simple user manual
     ```
     
